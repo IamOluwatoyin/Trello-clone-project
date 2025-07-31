@@ -1,0 +1,23 @@
+.cards{
+    width: 350px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: red;
+    padding: 10px;
+    
+    
+
+    
+}
+
+ .imageHolder{
+   width: 10%;
+   }
+
+.cards-desc{
+    font-size: 26px;
+    line-height: 36px;
+    font-weight: 500;
+}
