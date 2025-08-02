@@ -38,11 +38,10 @@
 }
 
 .features-grid {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 24px;
-  flex-wrap: wrap;
-  margin-top: 4%;
+  margin-top:4%;
 }
 
 .feature-card {

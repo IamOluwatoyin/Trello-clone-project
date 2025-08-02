@@ -3,3 +3,63 @@
   margin: 0;
   box-sizing: border-box;
 }
+.sub-header{
+  margin-top: 70px;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  background: yellow;
+  justify-content: center;
+  padding: 20px;
+  background-color: #DEEBFF;
+  color: #091e42;
+  font-size: 16px;
+  font-family: "charlie text", sans-serif;
+}
+.signup-container{
+  width: 100%;
+  height: 30vh;
+   display: flex;
+   justify-content: center;
+  align-items: center;
+  background-color: #f4f5f7;
+  flex-direction: column;
+  
+}
+.signup-Holder{
+   display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid whitesmoke;
+  margin-bottom: 10px;
+
+}
+.signup-input{
+  height: 40px;
+   width: 300px;
+   outline: none;
+   border: none;
+   background-color: white;
+   
+}
+.signup-Searchbutton{
+  width: 40%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0065ff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 11.2px 16px 12.8px;
+  font-family: "charlie text", sans-serif;
+
+}
+h2{
+  font-size: 36px;
+  color:#091e42;
+  font-family: "charlie display", sans-serif;
+  margin-bottom: 10px;
+}
+
